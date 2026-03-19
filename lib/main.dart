@@ -30,14 +30,11 @@ class _MyHomePageState extends State<MyHomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text('Calcultor'),
-        backgroundColor: Colors.greenAccent.shade400,
-      ),
+      appBar: AppBar(title: Text('Calcultor'), backgroundColor: Colors.blue),
       body: Container(
         width: double.infinity,
         height: double.infinity,
-        color: Colors.lightBlue.shade100,
+        color: Colors.blue.shade100,
         child: Center(
           child: Padding(
             padding: const EdgeInsets.all(16),
@@ -74,7 +71,7 @@ class _MyHomePageState extends State<MyHomePage> {
                     children: [
                       ElevatedButton(
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: Colors.teal.shade300,
+                          backgroundColor: Colors.blue,
                         ),
                         onPressed: () {
                           var fNum = int.tryParse(cont1.text) ?? 0;
@@ -87,7 +84,7 @@ class _MyHomePageState extends State<MyHomePage> {
                       SizedBox(width: 21),
                       ElevatedButton(
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: Colors.teal.shade300,
+                          backgroundColor: Colors.blue,
                         ),
 
                         onPressed: () {
@@ -103,7 +100,7 @@ class _MyHomePageState extends State<MyHomePage> {
                       SizedBox(width: 21),
                       ElevatedButton(
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: Colors.teal.shade300,
+                          backgroundColor: Colors.blue,
                         ),
 
                         onPressed: () {
@@ -117,7 +114,7 @@ class _MyHomePageState extends State<MyHomePage> {
                       SizedBox(width: 21),
                       ElevatedButton(
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: Colors.teal.shade300,
+                          backgroundColor: Colors.blue,
                         ),
 
                         onPressed: () {
